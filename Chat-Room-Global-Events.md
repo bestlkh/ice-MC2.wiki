@@ -1,13 +1,14 @@
-Author: Jun Zheng
+```
+Author(s): Jun Zheng (junthehacker)
 Date: October 23rd, 2017
-
+```
 There are some events you can use for the chat room interface.
 
-All emitters are registered in `events.js`, make sure you register all handlers after that file.
+All dispatchers are registered in `events.js`, make sure you bind all handlers after that file.
 
 ## onMainLoop
 
-This event is emitted every 10 milliseconds.
+This event is invoked every 10 milliseconds.
 
 ```javascript
 onMainLoop(function(){
@@ -17,7 +18,7 @@ onMainLoop(function(){
 
 ## onTouchMove
 
-This event will be emitted for all `touchmove` events in document.
+This event will be invoked for all `touchmove` events in document.
 
 ```javascript
 onTouchMove(function(e){
@@ -27,7 +28,7 @@ onTouchMove(function(e){
 
 ## onChatRoomInterfaceLoaded
 
-This event will be emitted once the chat room DOM elements are loaded.
+This event will be invoked once the chat room DOM elements are loaded.
 
 ```javascript
 onChatRoomInterfaceLoaded(function(){
@@ -37,7 +38,7 @@ onChatRoomInterfaceLoaded(function(){
 
 ## onChatTextBoxFocus
 
-This event will be emitted once the chat textbox is focused. **This event will only fire after `onChatRoomInterfaceLoaded` event is fired.**
+This event will be invoked once the chat textbox is focused. **This event will only fire after `onChatRoomInterfaceLoaded` event is invoked.**
 
 ```javascript
 onChatTextBoxFocus(function(e){
@@ -47,7 +48,7 @@ onChatTextBoxFocus(function(e){
 
 ## onChatTextBoxBlur
 
-This event will be emitted once the chat textbox has lost focus. **This event will only fire after `onChatRoomInterfaceLoaded` event is fired.**
+This event will be invoked once the chat textbox has lost focus. **This event will only fire after `onChatRoomInterfaceLoaded` event is invoked.**
 
 ```javascript
 onChatTextBoxBlur(function(e){
