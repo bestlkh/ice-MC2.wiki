@@ -86,6 +86,8 @@ Get username.
 
 ### `getText()`
 Get `MessageText` object associated with this message.
+
+**[MessageText Documentation](https://github.com/bestlkh/ice-MC2/wiki/MessageText-Class)**
 ```html
 <span>{{ msg.getText().getRaw() }}</span>
 ```
