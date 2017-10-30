@@ -6,3 +6,7 @@
 * [Chat Room Global Events](https://github.com/bestlkh/ice-MC2/wiki/Chat-Room-Global-Events)
 * [ICE Global Events](https://github.com/bestlkh/ice-MC2/wiki/ICE-Global-Events)
 * [Angular API Documentation](https://github.com/bestlkh/ice-MC2/wiki/Angular-API-Documentation)
+
+### Classes
+* [Message](https://github.com/bestlkh/ice-MC2/wiki/Message-Class)
+* [MessageText](https://github.com/bestlkh/ice-MC2/wiki/MessageText-Class)
