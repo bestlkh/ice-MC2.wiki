@@ -5,7 +5,7 @@ When contributing, please add your name to authors list, and update the date.
 ```
 
 ## `Message`
-Defined in `chatroom/message.js`.
+Defined in `chatroom/Message.js`.
 
 **Parameters**
 ```
