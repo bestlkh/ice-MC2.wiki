@@ -78,8 +78,14 @@ Get initials.
 <span>{{ msg.getInitials() }}</span>
 ```
 
-### `getText()`
-Get text version of the message.
+### `getUsername()`
+Get username.
 ```html
-<span>{{ msg.getText() }}</span>
+<span>{{ msg.getUsername() }}</span>
+```
+
+### `getText()`
+Get `MessageText` object associated with this message.
+```html
+<span>{{ msg.getText().getRaw() }}</span>
 ```
